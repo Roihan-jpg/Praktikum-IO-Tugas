@@ -1,0 +1,1 @@
+Halo, ini adalah file uji coba untuk tugas praktikum I/O menggunakan antarmuka grafis atau GUI. Semoga berhasil!
